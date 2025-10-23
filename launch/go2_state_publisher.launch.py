@@ -1,6 +1,6 @@
 from launch import LaunchDescription
 from launch_ros.actions import Node
-from go2_description import GO2_DESCRIPTION_URDF_PATH
+from go2_description_go2py import GO2_DESCRIPTION_URDF_PATH
 
 
 def generate_launch_description():
